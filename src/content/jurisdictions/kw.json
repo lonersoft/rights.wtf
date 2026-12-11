@@ -1,0 +1,35 @@
+{
+	"code": "kw",
+	"name": "Kuwait",
+	"parent": null,
+	"verification": "submitted",
+	"updatedAt": "2026-12-11",
+	"helplines": [],
+	"topics": {
+		"decriminalization": {
+			"status": "unknown",
+			"summary": "",
+			"sources": []
+		},
+		"marriage": {
+			"status": "unknown",
+			"summary": "",
+			"sources": []
+		},
+		"genderRecognition": {
+			"status": "unknown",
+			"summary": "",
+			"sources": []
+		},
+		"conversionTherapy": {
+			"status": "unknown",
+			"summary": "",
+			"sources": []
+		},
+		"asylum": {
+			"status": "unknown",
+			"summary": "",
+			"sources": []
+		}
+	}
+}
